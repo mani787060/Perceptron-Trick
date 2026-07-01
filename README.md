@@ -110,5 +110,3 @@ A synthetic binary classification dataset generated using Scikit-Learn to demons
 ## 🏁 Conclusion
 
 The Perceptron Trick is the core learning mechanism of the Perceptron algorithm. By implementing and visualizing it step by step, this project provides a clear understanding of how simple neural network models adjust their parameters to correctly classify data and learn linear decision boundaries.
-
-
